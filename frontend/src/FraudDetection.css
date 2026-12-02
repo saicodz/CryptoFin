@@ -1,0 +1,674 @@
+
+.fraud-detection-section {
+  width: 100%;
+  margin-top: 34px;
+
+  /* Independent light-theme palette */
+  --text-primary: #172033;
+  --text-secondary: #596579;
+  --card-bg: #ffffff;
+  --input-bg: #f5f7fb;
+  --border-color: #dce3ed;
+
+  color: var(--text-primary);
+}
+
+.fraud-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.fraud-page-header h2 {
+  margin: 7px 0 8px;
+  color: var(--text-primary);
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.fraud-page-header p,
+.fraud-panel-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.fraud-section-eyebrow {
+  color: #1769b0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fraud-header-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid #b8d8f5;
+  border-radius: 8px;
+  color: #155b98;
+  background: #edf6ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  white-space: nowrap;
+}
+
+.fraud-header-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #15945c;
+  box-shadow: 0 0 9px rgba(21, 148, 92, 0.3);
+}
+
+.fraud-info-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 15px;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 13px 16px;
+  border: 1px solid #c8def5;
+  border-radius: 9px;
+  background: #f1f7ff;
+  font-size: 12px;
+}
+
+.fraud-info-banner strong {
+  color: #155b98;
+}
+
+.fraud-info-banner span {
+  color: var(--text-secondary);
+}
+
+.fraud-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.fraud-panel {
+  min-width: 0;
+  margin-bottom: 18px;
+  padding: 21px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--card-bg);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
+}
+
+.fraud-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 21px;
+}
+
+.fraud-panel-heading h3,
+.fraud-result-header h3 {
+  margin: 0 0 6px;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.fraud-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 19px;
+}
+
+.fraud-form-group > label {
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.fraud-form-group input[type="text"],
+.fraud-form-group select {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+  outline: none;
+  background: #ffffff;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 12px;
+}
+
+.fraud-form-group select option {
+  background: #ffffff;
+  color: #172033;
+}
+
+.fraud-form-group input[type="text"]:focus,
+.fraud-form-group select:focus {
+  border-color: #287bd0;
+  box-shadow: 0 0 0 3px rgba(40, 123, 208, 0.13);
+}
+
+.fraud-form-group small {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.fraud-mode-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.fraud-mode-option {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-height: 85px;
+  padding: 13px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.fraud-mode-option:hover {
+  border-color: #287bd0;
+  background: #f5f9ff;
+}
+
+.fraud-mode-option.active {
+  border-color: #287bd0;
+  background: #edf5ff;
+  box-shadow: 0 0 0 1px rgba(40, 123, 208, 0.12);
+}
+
+.fraud-mode-option strong {
+  color: #172033;
+  font-size: 12px;
+}
+
+.fraud-mode-option span {
+  color: #596579;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.fraud-file-input {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 13px;
+  border: 1px dashed #aebed1;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.fraud-file-input input {
+  width: 100%;
+  color: #46546a;
+  font-size: 11px;
+}
+
+.fraud-file-input input::file-selector-button {
+  margin-right: 10px;
+  padding: 7px 11px;
+  border: 1px solid #c5d6e8;
+  border-radius: 5px;
+  background: #eaf3fc;
+  color: #174f82;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.fraud-file-input input::file-selector-button:hover {
+  background: #dcecff;
+}
+
+.fraud-file-name {
+  overflow-wrap: anywhere;
+  color: #172033;
+  font-size: 11px;
+}
+
+.fraud-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 39px;
+  padding: 10px 15px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.18s ease, background 0.18s ease;
+}
+
+.fraud-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.fraud-button-primary {
+  background: #1769b0;
+  color: #ffffff;
+}
+
+.fraud-button-primary:hover:not(:disabled) {
+  background: #10558f;
+}
+
+.fraud-button-secondary {
+  border-color: #cbd5e1;
+  background: #f5f7fb;
+  color: #26354a;
+}
+
+.fraud-button-secondary:hover:not(:disabled) {
+  background: #e8eef6;
+}
+
+.fraud-submit-button {
+  width: 100%;
+  min-height: 43px;
+  margin-top: 3px;
+}
+
+.fraud-method-card {
+  display: flex;
+  gap: 13px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e5eaf1;
+}
+
+.fraud-method-card:first-of-type {
+  padding-top: 0;
+}
+
+.fraud-method-number {
+  display: flex;
+  flex: 0 0 31px;
+  justify-content: center;
+  align-items: center;
+  width: 31px;
+  height: 31px;
+  border-radius: 8px;
+  background: #edf5ff;
+  color: #1769b0;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.fraud-method-card h4 {
+  margin: 1px 0 6px;
+  color: #172033;
+  font-size: 12px;
+}
+
+.fraud-method-card p {
+  margin: 0;
+  color: #596579;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.fraud-method-note {
+  margin-top: 17px;
+  padding: 12px;
+  border: 1px solid #f0d9a8;
+  border-radius: 7px;
+  background: #fff9ec;
+  color: #596579;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.fraud-method-note strong {
+  color: #87520c;
+}
+
+.fraud-message {
+  margin: 13px 0;
+  padding: 11px 13px;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.fraud-message-error {
+  border: 1px solid #f3c4c4;
+  background: #fff1f1;
+  color: #a52323;
+}
+
+.fraud-results {
+  margin-top: 23px;
+}
+
+.fraud-result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 21px;
+}
+
+.fraud-result-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.fraud-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.fraud-metric-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.fraud-metric-label {
+  color: #596579;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.fraud-metric-value {
+  overflow-wrap: anywhere;
+  color: #172033;
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.fraud-metric-helper {
+  color: #66748a;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.fraud-result-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid #e5eaf1;
+}
+
+.fraud-result-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.fraud-result-details span {
+  color: #596579;
+  font-size: 10px;
+}
+
+.fraud-result-details strong {
+  overflow-wrap: anywhere;
+  color: #172033;
+  font-size: 11px;
+}
+
+.fraud-subheading {
+  margin: 22px 0 12px;
+  color: #172033;
+  font-size: 12px;
+}
+
+.fraud-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.fraud-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.fraud-table th,
+.fraud-table td {
+  padding: 12px 13px;
+  border-bottom: 1px solid #e5eaf1;
+  font-size: 11px;
+}
+
+.fraud-table th {
+  background: #f3f6fa;
+  color: #435168;
+  font-weight: 650;
+}
+
+.fraud-table td {
+  background: #ffffff;
+  color: #26354a;
+}
+
+.fraud-table tbody tr:hover td {
+  background: #f8fafc;
+}
+
+.fraud-confusion-table {
+  max-width: 500px;
+}
+
+.fraud-confusion-table td {
+  font-weight: 700;
+}
+
+.fraud-status-pill {
+  display: inline-flex;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 750;
+  text-transform: capitalize;
+}
+
+.fraud-status-normal {
+  background: #e6f7ef;
+  color: #147345;
+}
+
+.fraud-status-anomaly {
+  background: #fff0f0;
+  color: #a52323;
+}
+
+.fraud-inline-note {
+  margin: 13px 0 0;
+  color: #596579;
+  font-size: 11px;
+}
+
+.fraud-progress-track {
+  width: 100%;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e8edf4;
+}
+
+.fraud-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #bd801b;
+  transition: width 0.3s ease;
+}
+
+.fraud-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+  color: #596579;
+  font-size: 10px;
+}
+
+.fraud-interpretation {
+  margin-bottom: 19px;
+  padding: 15px 17px;
+  border: 1px solid #f0d9a8;
+  border-radius: 9px;
+  background: #fff9ec;
+}
+
+.fraud-interpretation strong {
+  color: #87520c;
+  font-size: 12px;
+}
+
+.fraud-interpretation p {
+  margin: 7px 0 0;
+  color: #596579;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.fraud-text-button {
+  padding: 5px 9px;
+  border: 1px solid #b8d8f5;
+  border-radius: 5px;
+  background: #edf6ff;
+  color: #155b98;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fraud-text-button:hover {
+  background: #dceeff;
+}
+
+.fraud-muted {
+  color: #596579;
+  font-size: 12px;
+}
+
+.fraud-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 28px 15px;
+  color: #596579;
+  text-align: center;
+}
+
+.fraud-empty-icon {
+  color: #64748b;
+  font-size: 25px;
+  opacity: 0.8;
+}
+
+.fraud-empty-state strong {
+  color: #172033;
+  font-size: 12px;
+}
+
+.fraud-empty-state p {
+  margin: 0;
+  color: #596579;
+  font-size: 11px;
+}
+
+.fraud-download-status {
+  min-height: 16px;
+  color: #596579;
+  font-size: 10px;
+}
+
+/* Keyboard accessibility */
+.fraud-detection-section button:focus-visible,
+.fraud-detection-section input:focus-visible,
+.fraud-detection-section select:focus-visible {
+  outline: 2px solid #287bd0;
+  outline-offset: 2px;
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+  .fraud-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fraud-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .fraud-page-header {
+    flex-direction: column;
+  }
+
+  .fraud-header-tag {
+    align-self: flex-start;
+  }
+
+  .fraud-panel {
+    padding: 15px;
+  }
+
+  .fraud-mode-options {
+    grid-template-columns: 1fr;
+  }
+
+  .fraud-result-header {
+    flex-direction: column;
+  }
+
+  .fraud-result-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fraud-metrics-grid {
+    gap: 8px;
+  }
+
+  .fraud-metric-card {
+    padding: 11px;
+  }
+
+  .fraud-metric-value {
+    font-size: 18px;
+  }
+
+  .fraud-info-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

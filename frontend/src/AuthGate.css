@@ -1,0 +1,162 @@
+
+/* Top navigation profile dropdown */
+.topbar-right > .profile-avatar {
+  display: none;
+}
+
+.auth-profile-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 4px 7px 4px 4px;
+  border: 1px solid transparent;
+  border-radius: 22px;
+  background: transparent;
+  color: #344157;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.auth-profile-trigger:hover,
+.auth-profile-trigger[aria-expanded="true"] {
+  background: #f6f7fc;
+  border-color: #e9eaf4;
+}
+
+.auth-profile-avatar {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eae9ff;
+  color: #675be4;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.auth-profile-avatar.large {
+  width: 40px;
+  height: 40px;
+}
+
+.auth-profile-name {
+  max-width: 130px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.auth-profile-chevron {
+  color: #8993a3;
+  font-size: 16px;
+}
+
+.auth-profile-dropdown {
+  position: absolute;
+  top: calc(100% + 13px);
+  right: 0;
+  z-index: 10000;
+  width: 255px;
+  padding: 13px;
+  border: 1px solid #e8ebf2;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(23, 35, 58, 0.16);
+  animation: auth-dropdown-in 0.16s ease-out;
+}
+
+.auth-dropdown-user {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 5px 3px 12px;
+}
+
+.auth-dropdown-user > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.auth-dropdown-user strong {
+  color: #253147;
+  font-size: 12px;
+}
+
+.auth-dropdown-user span:not(.auth-profile-avatar) {
+  overflow-wrap: anywhere;
+  color: #8993a3;
+  font-size: 10px;
+}
+
+.auth-dropdown-divider {
+  height: 1px;
+  background: #edf0f5;
+  margin: 3px 0 11px;
+}
+
+.auth-account-label {
+  padding: 3px 5px 10px;
+  color: #8993a3;
+  font-size: 10px;
+}
+
+.auth-signout-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: #fff5f5;
+  color: #d34f5c;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.auth-signout-button:hover {
+  background: #ffe9e9;
+}
+
+.auth-signout-button span {
+  font-size: 16px;
+}
+
+@keyframes auth-dropdown-in {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .auth-profile-name {
+    display: none;
+  }
+
+  .auth-profile-trigger {
+    gap: 4px;
+  }
+
+  .auth-profile-dropdown {
+    width: min(255px, calc(100vw - 30px));
+  }
+}

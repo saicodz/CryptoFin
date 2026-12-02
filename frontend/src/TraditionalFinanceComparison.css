@@ -1,0 +1,310 @@
+
+.tf-module {
+  margin: 28px 0;
+  background: transparent;
+  color: #182338;
+}
+
+.tf-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+  margin: 0 0 20px;
+}
+
+.tf-eyebrow {
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+  color: #7770e8;
+  margin-bottom: 9px;
+}
+
+.tf-heading h2 {
+  font-size: 25px;
+  letter-spacing: -0.7px;
+  margin: 0;
+}
+
+.tf-heading p {
+  font-size: 12px;
+  color: #7c8798;
+  margin: 8px 0 0;
+  line-height: 1.6;
+}
+
+.tf-tag {
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+  color: #675be4;
+  background: #f0edff;
+  padding: 8px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.tf-tabs {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.tf-tabs button {
+  border: 1px solid #e5e9f1;
+  background: #fff;
+  color: #687489;
+  padding: 10px 13px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tf-tabs button:hover {
+  border-color: #665be9;
+}
+
+.tf-tabs button.active {
+  background: #665be9;
+  border-color: #665be9;
+  color: #fff;
+}
+
+.tf-card {
+  background: #fff;
+  border: 1px solid #e9edf4;
+  border-radius: 11px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px #1a29400a;
+}
+
+.tf-table-head,
+.tf-row-content {
+  display: grid;
+  grid-template-columns:
+    minmax(150px, 0.8fr)
+    minmax(0, 1.2fr)
+    minmax(0, 1.2fr);
+  gap: 18px;
+  padding: 15px 19px;
+}
+
+.tf-table-head {
+  background: #f8f9fc;
+  color: #8994a5;
+  font-size: 9px;
+  letter-spacing: 0.7px;
+  font-weight: 750;
+}
+
+.tf-comparison-item {
+  border-top: 1px solid #eff1f5;
+}
+
+.tf-row-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  background: #fff;
+  border: 0;
+  padding: 13px 19px 0;
+  color: #344157;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tf-row-button strong {
+  font-size: 11px;
+}
+
+.tf-row-button span {
+  font-size: 17px;
+  color: #7770e8;
+}
+
+.tf-row-content {
+  padding-top: 8px;
+  padding-bottom: 13px;
+}
+
+.tf-row-content p {
+  font-size: 11px;
+  line-height: 1.65;
+  color: #687489;
+  margin: 0;
+}
+
+.tf-note {
+  margin: 0 19px 14px;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: #f7f8fc;
+  color: #727e91;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.tf-ratings {
+  padding: 20px;
+}
+
+.tf-ratings h3 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.tf-ratings > p {
+  font-size: 10px;
+  color: #8792a3;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.tf-score-row {
+  padding: 13px 0;
+  border-top: 1px solid #eff1f5;
+}
+
+.tf-score-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #344157;
+  margin-bottom: 9px;
+}
+
+.tf-score-line {
+  display: grid;
+  grid-template-columns: 95px minmax(80px, 1fr) 35px;
+  gap: 10px;
+  align-items: center;
+  margin: 7px 0;
+}
+
+.tf-score-name {
+  font-size: 10px;
+  color: #7c8798;
+}
+
+.tf-track {
+  height: 8px;
+  border-radius: 10px;
+  background: #eef0f5;
+  overflow: hidden;
+}
+
+.tf-fill {
+  display: block;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.tf-bank {
+  background: #7183df;
+}
+
+.tf-chain {
+  background: #23ae89;
+}
+
+.tf-score-line b {
+  font-size: 10px;
+  color: #59667a;
+}
+
+.tf-ratings .tf-note {
+  margin: 14px 0 0;
+}
+
+.tf-implication-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.tf-implication-grid article {
+  background: #fff;
+  border: 1px solid #e9edf4;
+  border-radius: 10px;
+  padding: 19px;
+  box-shadow: 0 2px 8px #1a29400a;
+}
+
+.tf-implication-grid article > span {
+  font-size: 10px;
+  color: #7770e8;
+  font-weight: 800;
+}
+
+.tf-implication-grid h3 {
+  font-size: 13px;
+  margin: 10px 0 7px;
+}
+
+.tf-implication-grid p {
+  font-size: 11px;
+  color: #758195;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.tf-footer-note {
+  margin-top: 14px;
+  padding: 13px 15px;
+  border: 1px solid #e9edf4;
+  border-radius: 8px;
+  background: #fafbfe;
+}
+
+.tf-footer-note strong {
+  font-size: 10px;
+  color: #59667a;
+}
+
+.tf-footer-note p {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #8993a3;
+  margin: 5px 0 0;
+}
+
+@media (max-width: 700px) {
+  .tf-heading {
+    flex-direction: column;
+  }
+
+  .tf-table-head {
+    display: none;
+  }
+
+  .tf-row-content {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 9px 19px 13px;
+  }
+
+  .tf-row-content p:first-child::before {
+    content: "Traditional finance: ";
+    font-weight: 700;
+    color: #59667a;
+  }
+
+  .tf-row-content p:last-child::before {
+    content: "Cryptocurrency: ";
+    font-weight: 700;
+    color: #59667a;
+  }
+
+  .tf-implication-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tf-score-line {
+    grid-template-columns: 78px minmax(50px, 1fr) 30px;
+  }
+}
