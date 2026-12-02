@@ -1,4 +1,6 @@
+
 # CryptoFin
+
 ### AI-Driven Cryptocurrency Intelligence and Financial Risk Assessment Platform
 
 **CryptoFin** is an AI-driven cryptocurrency intelligence platform developed as an individual final-year B.Tech Computer Science and Engineering project. It explores cryptocurrency market behaviour and its implications for the financial industry through market analysis, risk assessment, price forecasting and fraud analysis.
@@ -17,6 +19,28 @@ The platform combines a React-based frontend, Python Flask backend and MySQL dat
 - **Traditional Finance Comparison:** Explore differences between cryptocurrency and traditional financial systems.
 - **User Authentication:** Registration, login and user account management.
 - **Watchlist:** Maintain a personalised cryptocurrency watchlist.
+
+## Application Screenshots
+
+### 1. Cryptocurrency Dashboard
+
+![CryptoFin Dashboard](docs/screenshots/dashboard.png)
+
+### 2. Historical Market Analysis
+
+![Historical Market Analysis](docs/screenshots/historical-market.png)
+
+### 3. Risk Assessment
+
+![Risk Assessment](docs/screenshots/risk-assessment.png)
+
+### 4. Price Forecasting
+
+![Price Forecasting](docs/screenshots/price-forecasting.png)
+
+### 5. Fraud Detection and Analysis
+
+![Fraud Detection](docs/screenshots/fraud-detection.png)
 
 ## Technology Stack
 
@@ -57,9 +81,23 @@ CryptoFin/
 │       ├── RiskAssessment.jsx
 │       └── TraditionalFinanceComparison.jsx
 │
+├── database/
+│   ├── README.md
+│   └── schema.sql
+│
+├── docs/
+│   └── screenshots/
+│       ├── dashboard.png
+│       ├── historical-market.png
+│       ├── risk-assessment.png
+│       ├── price-forecasting.png
+│       └── fraud-detection.png
+│
 ├── scripts/
 │   └── market_data_scheduler.py
 │
+├── requirements.txt
+├── README.md
 └── .gitignore
 ```
 
@@ -91,31 +129,39 @@ cd CryptoFin
 
 ### 2. Backend Setup
 
-Create and activate a Python virtual environment:
+Create a Python virtual environment:
 
 ```bash
 python -m venv .venv
 ```
 
-Windows PowerShell:
+Activate it using Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install the backend dependencies using the project's requirements file, once provided:
+Install Python dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Configure the required database connection and application environment variables locally. Never commit your `.env` file or credentials.
+Configure the database connection and application environment variables in a local `backend/.env` file. Refer to the [Backend Setup Guide](backend/README.md).
+
+Never commit your `.env` file or credentials.
 
 Start the Flask backend:
 
 ```bash
 cd backend
 python app.py
+```
+
+The backend runs at:
+
+```text
+http://127.0.0.1:5000
 ```
 
 ### 3. Frontend Setup
@@ -129,6 +175,13 @@ npm run dev
 ```
 
 Open the local development URL displayed by Vite in your browser.
+
+### 4. Database Setup
+
+Create the MySQL database and configure the connection using the instructions in:
+
+- [Database Documentation](database/README.md)
+- [Database Schema](database/schema.sql)
 
 ## API Modules
 
@@ -146,13 +199,24 @@ The backend provides API functionality for:
 
 CryptoFin uses MySQL 8.0. The project database is named `cryptofin_db`.
 
-The database includes tables for users, cryptocurrencies, market data, watchlists, risk assessments, price predictions and fraud analyses.
+The database includes tables for:
 
-A sanitised database schema and setup instructions will be added to the repository documentation.
+1. `users`
+2. `cryptocurrencies`
+3. `market_data`
+4. `watchlists`
+5. `risk_assessments`
+6. `price_predictions`
+7. `fraud_analyses`
+8. `audit_logs`
+9. `generated_reports`
+
+The repository includes the database schema and setup documentation. The schema contains table definitions, not exported user records.
 
 ## Research Project
 
-**Research Title:**  
+**Research Title:**
+
 *AI-Driven Cryptocurrency Intelligence: An Integrated Framework for Market Prediction and Financial Risk Assessment*
 
 **Institution:** Chhatrapati Shivaji Maharaj University, Navi Mumbai, Maharashtra, India
@@ -161,9 +225,9 @@ A sanitised database schema and setup instructions will be added to the reposito
 
 ## Code Availability
 
-The complete project source code is publicly available at:
+The complete project source code is publicly available on GitHub:
 
-[https://github.com/saicodz/CryptoFin](https://github.com/saicodz/CryptoFin)
+[CryptoFin GitHub Repository](https://github.com/saicodz/CryptoFin)
 
 ## Future Scope
 
