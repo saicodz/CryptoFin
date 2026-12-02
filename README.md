@@ -173,6 +173,13 @@ The complete project source code is publicly available at:
 - Additional cryptocurrency market indicators.
 - Further evaluation using larger historical datasets.
 
+## Documentation
+
+- [Backend Setup Guide](backend/README.md)
+- [Database Documentation](database/README.md)
+- [Database Schema](database/schema.sql)
+- [Python Dependencies](requirements.txt)
+
 ## Disclaimer
 
 CryptoFin is an academic and research project. Its forecasts and risk assessments are for educational and research purposes only and should not be considered financial or investment advice.
