@@ -1,9 +1,9 @@
-
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
+import API_BASE_URL from "./api";
 import "./AuthGate.css";
 
-const API_BASE = "http://127.0.0.1:5000/api/auth";
+const API_BASE = `${API_BASE_URL}/api/auth`;
 const TOKEN_KEY = "cryptofin_auth_token";
 
 export default function AuthGate({ children }) {

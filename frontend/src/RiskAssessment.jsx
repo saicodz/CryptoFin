@@ -1,9 +1,9 @@
-
 import { useCallback, useEffect, useMemo, useState } from "react";
+import API_BASE_URL from "./api";
 import "./RiskAssessment.css";
 
-const RISK_API_URL = "http://127.0.0.1:5000/api/risk/assess";
-const RISK_HISTORY_API_URL = "http://127.0.0.1:5000/api/risk/history";
+const RISK_API_URL = `${API_BASE_URL}/api/risk/assess`;
+const RISK_HISTORY_API_URL = `${API_BASE_URL}/api/risk/history`;
 
 const RISK_PERIODS = [
   { label: "7D", days: 7 },

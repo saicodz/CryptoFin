@@ -1,8 +1,8 @@
-
 import { useCallback, useEffect, useMemo, useState } from "react";
+import API_ROOT from "./api";
 import "./FraudDetection.css";
 
-const API_BASE_URL = "http://127.0.0.1:5000/api";
+const API_BASE_URL = `${API_ROOT}/api`;
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 
 async function readApiResponse(response) {

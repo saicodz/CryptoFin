@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
+import API_BASE_URL from "./api";
 import "./PriceForecasting.css";
 
-const API = "http://127.0.0.1:5000/api/forecast";
+const API = `${API_BASE_URL}/api/forecast`;
 
 const HORIZONS = [
   { value: "1d", label: "1 Day" },

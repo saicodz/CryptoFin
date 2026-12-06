@@ -50,11 +50,20 @@ app.register_blueprint(auth_bp)
 
 app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024
 
+frontend_url = os.getenv("FRONTEND_URL", "").strip().rstrip("/")
+allowed_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
+if frontend_url:
+    allowed_origins.append(frontend_url)
+
 CORS(
     app,
     resources={
         r"/api/*": {
-            "origins": ["http://localhost:5173"]
+            "origins": allowed_origins
         }
     }
 )

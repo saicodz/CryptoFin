@@ -1,13 +1,14 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import "./App.css";
 import "./HistoricalChart.css";
+import API_BASE_URL from "./api";
 import RiskAssessment from "./RiskAssessment";
 import PriceForecasting from "./PriceForecasting";
 import FraudDetection from "./FraudDetection";
 import TraditionalFinanceComparison from "./TraditionalFinanceComparison";
 
-const API_URL = "http://127.0.0.1:5000/api/market/prices";
-const HISTORY_API_URL = "http://127.0.0.1:5000/api/market/history";
+const API_URL = `${API_BASE_URL}/api/market/prices`;
+const HISTORY_API_URL = `${API_BASE_URL}/api/market/history`;
 
 const PERIODS = [
   { label: "1D", days: 1 },
